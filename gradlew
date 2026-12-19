@@ -1,8 +1,6 @@
 #! /bin/bash
-echo "== gradle version"
-/usr/bin/gradle --version 2>&1 | head -20 || true
-echo "== gradle help"
-/usr/bin/gradle --help 2>&1 | head -80 || true
-echo "== tools"
-ls /usr/bin | grep -E 'apk|smali|grad|javac' | head -30
+echo "== gradle tasks"
+/usr/bin/gradle tasks 2>&1 | head -60 || true
+echo "== gradle help ctx"
+/usr/bin/gradle help 2>&1 | head -40 || true
 echo "== done"
