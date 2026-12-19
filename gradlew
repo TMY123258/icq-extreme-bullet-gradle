@@ -1,10 +1,7 @@
 #! /bin/bash
-cd /tmp && rm -rf gpinit && mkdir gpinit && cd gpinit
-/usr/bin/gradle init > /dev/null 2>&1 || true
-echo "== settings"
-cat settings.gradle.kts 2>/dev/null | head -50
-echo "== build"
-cat build.gradle.kts 2>/dev/null | head -90
-echo "== props"
-cat gradle.properties 2>/dev/null | head -30
+echo PWD=$(pwd)
+ls -la | head -20
+echo "== tasks on init scaffold"
+cd /tmp && rm -rf gt && mkdir gt && cd gt && /usr/bin/gradle init > /dev/null 2>&1 || true
+/usr/bin/gradle tasks 2>&1 | head -60
 echo "== done"
