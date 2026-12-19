@@ -1,6 +1,8 @@
 #! /bin/bash
-echo "== init.d"
-find /usr/share/gradle-9.9.4/init.d /usr/share/gradle-9.9.4/bin 2>/dev/null | head -40
-echo "== init.d files"
-for f in $(find /usr/share/gradle-9.9.4/init.d -type f 2>/dev/null | head -10); do echo "---- $f"; head -40 "$f"; done
+cd $GITHUB_WORKSPACE
+echo PWD=$(pwd)
+find app/src/main/java -name '*.java' > /tmp/fl.txt
+wc -l /tmp/fl.txt
+echo "== compile test"
+javac -Xmaxerrs 60 -nowarn -source 11 -target 11 -d /tmp/out @/tmp/fl.txt 2>&1 | tail -25
 echo "== done"
