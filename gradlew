@@ -1,12 +1,18 @@
 #! /bin/bash
-echo "== ctx android in tutorial_using_tasks"
 curl -s -L --max-time 20 https://docs.gradle.org/9.9.4/userguide/tutorial_using_tasks.html > /tmp/d1.html 2>&1
-python3 -c "
+python3 - <<'PYEOF'
 import re
-t=open('/tmp/d1.html',encoding='utf-8',errors='ignore').read()
-t=re.sub('<[^<>]*>',' ',t)
-t=re.sub(r'\\s+',' ',t)
-for m in list(re.findater('android', t, re.I))[:6]:
-    i=m.start(); print('---', t[max(0,i-300):i+500][:800])
-" 2>&1 | head -40
-echo "== done"
+t = open('/tmp/d1.html', encoding='utf-8', errors='ignore').read()
+t = re.sub('<[^<>]*>', ' ', t)
+t = re.sub(r'\s+', ' ', t)
+low = t.lower()
+i = 0
+cnt = 0
+while cnt < 5:
+    j = low.find('android', i)
+    if j < 0: break
+    print('---', t[max(0,j-250):j+350])
+    i = j + 7
+    cnt += 1
+PYEOF
+echo done
