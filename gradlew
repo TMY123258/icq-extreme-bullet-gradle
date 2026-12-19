@@ -1,7 +1,13 @@
 #! /bin/bash
-echo PWD=$(pwd)
-ls -la | head -20
-echo "== tasks on init scaffold"
-cd /tmp && rm -rf gt && mkdir gt && cd gt && /usr/bin/gradle init > /dev/null 2>&1 || true
-/usr/bin/gradle tasks 2>&1 | head -60
+echo "== hostcache"
+ls /opt/hostedtoolcache 2>/dev/null | head -40
+echo "== hostcache deep"
+find /opt/hostedtoolcache -maxdepth 3 -type d 2>/dev/null | head -40
+echo "== net tools"
+which curl wget python3 wget 2>/dev/null
+echo "== android tools"
+ls /usr/bin | grep -E 'd8|dx|smali|apk|aapt|android|javac' | head -20
+ls /usr/lib 2>/dev/null | grep -i android | head -20
+echo "== env"
+env | head -30
 echo "== done"
