@@ -1,9 +1,10 @@
 #! /bin/bash
-echo "== gradle init"
 cd /tmp && rm -rf gpinit && mkdir gpinit && cd gpinit
-/usr/bin/gradle init 2>&1 | head -40
-echo "== files"
-find . -type f | head -40
-echo "== content"
-for f in settings.gradle build.gradle; do echo "---- $f"; cat $f 2>/dev/null | head -80; done
+/usr/bin/gradle init > /dev/null 2>&1 || true
+echo "== settings"
+cat settings.gradle.kts 2>/dev/null | head -50
+echo "== build"
+cat build.gradle.kts 2>/dev/null | head -90
+echo "== props"
+cat gradle.properties 2>/dev/null | head -30
 echo "== done"
