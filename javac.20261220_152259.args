@@ -1,0 +1,14 @@
+-Xmaxerrs
+200
+-nowarn
+-source
+11
+-target
+11
+-classpath
+/tmp/android34.jar
+-sourcepath
+/sdcard/工作区/源码区「做出来的源码放这里」/项目二/怒川自动注入_27.0_反编译/sources
+-d
+/tmp/all-out
+@/tmp/all_abs.txt
