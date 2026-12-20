@@ -20,9 +20,9 @@ jobs:
     - name: Build Debug APK
       run: |
         chmod +x gradlew
-        ./gradlew assembleDebug --no-daemon --stacktrace > build.log 2>&1 || true
+        ./gradlew assembleDebug --no-daemon --stacktrace --info > build.log 2>&1 || true
         echo "=== 错误部分 ==="
-        grep -A 30 "What went wrong" build.log || tail -80 build.log
+        grep -B5 -A 40 "What went wrong" build.log || grep -B3 -A20 "Resource compilation failed" build.log || tail -100 build.log
         exit 1
 
     - name: Upload APK
