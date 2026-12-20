@@ -17,13 +17,13 @@ jobs:
         java-version: '17'
         distribution: 'temurin'
 
-    - name: Setup Gradle
-      uses: gradle/actions/setup-gradle@v3
-
     - name: Build Debug APK
       run: |
         chmod +x gradlew
-        ./gradlew assembleDebug --no-daemon --stacktrace 2>&1 | tail -100
+        ./gradlew assembleDebug --no-daemon --stacktrace > build.log 2>&1 || true
+        echo "=== 错误部分 ==="
+        grep -A 30 "What went wrong" build.log || tail -80 build.log
+        exit 1
 
     - name: Upload APK
       uses: actions/upload-artifact@v4
