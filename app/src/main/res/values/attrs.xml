@@ -1,14 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
+<?xml version="1.0" ?><resources>
     <attr name="actionBarDivider" format="reference">
     </attr>
     <attr name="actionBarItemBackground" format="reference">
     </attr>
     <attr name="actionBarPopupTheme" format="reference">
     </attr>
-    <attr name="actionBarSize" format="dimension">
-        <enum name="wrap_content" value="0" />
-    </attr>
+    
     <attr name="actionBarSplitStyle" format="reference">
     </attr>
     <attr name="actionBarStyle" format="reference">
@@ -94,12 +91,12 @@
     <attr name="alpha" format="float">
     </attr>
     <attr name="alphabeticModifiers">
-        <flag name="ALT" value="0x2" />
-        <flag name="CTRL" value="0x1000" />
-        <flag name="FUNCTION" value="0x8" />
-        <flag name="META" value="0x10000" />
-        <flag name="SHIFT" value="0x1" />
-        <flag name="SYM" value="0x4" />
+        <flag name="ALT" value="0x2"/>
+        <flag name="CTRL" value="0x1000"/>
+        <flag name="FUNCTION" value="0x8"/>
+        <flag name="META" value="0x10000"/>
+        <flag name="SHIFT" value="0x1"/>
+        <flag name="SYM" value="0x4"/>
     </attr>
     <attr name="alwaysExpand" format="boolean">
     </attr>
@@ -112,9 +109,9 @@
     <attr name="arrowShaftLength" format="dimension">
     </attr>
     <attr name="artwork_display_mode">
-        <enum name="fill" value="2" />
-        <enum name="fit" value="1" />
-        <enum name="off" value="0" />
+        <enum name="fill" value="2"/>
+        <enum name="fit" value="1"/>
+        <enum name="off" value="0"/>
     </attr>
     <attr name="autoCompleteTextViewStyle" format="reference">
     </attr>
@@ -126,10 +123,7 @@
     </attr>
     <attr name="autoSizeStepGranularity" format="dimension">
     </attr>
-    <attr name="autoSizeTextType">
-        <enum name="none" value="0" />
-        <enum name="uniform" value="1" />
-    </attr>
+    
     <attr name="auto_show" format="boolean">
     </attr>
     <attr name="background" format="reference">
@@ -141,18 +135,18 @@
     <attr name="backgroundTint" format="color">
     </attr>
     <attr name="backgroundTintMode">
-        <enum name="add" value="16" />
-        <enum name="multiply" value="14" />
-        <enum name="screen" value="15" />
-        <enum name="src_atop" value="9" />
-        <enum name="src_in" value="5" />
-        <enum name="src_over" value="3" />
+        <enum name="add" value="16"/>
+        <enum name="multiply" value="14"/>
+        <enum name="screen" value="15"/>
+        <enum name="src_atop" value="9"/>
+        <enum name="src_in" value="5"/>
+        <enum name="src_over" value="3"/>
     </attr>
     <attr name="barLength" format="dimension">
     </attr>
     <attr name="bar_gravity">
-        <enum name="bottom" value="1" />
-        <enum name="center" value="0" />
+        <enum name="bottom" value="1"/>
+        <enum name="center" value="0"/>
     </attr>
     <attr name="bar_height" format="dimension">
     </attr>
@@ -173,9 +167,9 @@
     <attr name="buttonCompat" format="reference">
     </attr>
     <attr name="buttonGravity">
-        <flag name="bottom" value="0x50" />
-        <flag name="center_vertical" value="0x10" />
-        <flag name="top" value="0x30" />
+        <flag name="bottom" value="0x50"/>
+        <flag name="center_vertical" value="0x10"/>
+        <flag name="top" value="0x30"/>
     </attr>
     <attr name="buttonIconDimen" format="dimension">
     </attr>
@@ -188,24 +182,24 @@
     <attr name="buttonTint" format="color">
     </attr>
     <attr name="buttonTintMode">
-        <enum name="add" value="16" />
-        <enum name="multiply" value="14" />
-        <enum name="screen" value="15" />
-        <enum name="src_atop" value="9" />
-        <enum name="src_in" value="5" />
-        <enum name="src_over" value="3" />
+        <enum name="add" value="16"/>
+        <enum name="multiply" value="14"/>
+        <enum name="screen" value="15"/>
+        <enum name="src_atop" value="9"/>
+        <enum name="src_in" value="5"/>
+        <enum name="src_over" value="3"/>
     </attr>
     <attr name="checkMarkCompat" format="reference">
     </attr>
     <attr name="checkMarkTint" format="color">
     </attr>
     <attr name="checkMarkTintMode">
-        <enum name="add" value="16" />
-        <enum name="multiply" value="14" />
-        <enum name="screen" value="15" />
-        <enum name="src_atop" value="9" />
-        <enum name="src_in" value="5" />
-        <enum name="src_over" value="3" />
+        <enum name="add" value="16"/>
+        <enum name="multiply" value="14"/>
+        <enum name="screen" value="15"/>
+        <enum name="src_atop" value="9"/>
+        <enum name="src_in" value="5"/>
+        <enum name="src_over" value="3"/>
     </attr>
     <attr name="checkboxStyle" format="reference">
     </attr>
@@ -276,13 +270,13 @@
     <attr name="dialogTheme" format="reference">
     </attr>
     <attr name="displayOptions">
-        <flag name="disableHome" value="0x20" />
-        <flag name="homeAsUp" value="0x4" />
-        <flag name="none" value="0" />
-        <flag name="showCustom" value="0x10" />
-        <flag name="showHome" value="0x2" />
-        <flag name="showTitle" value="0x8" />
-        <flag name="useLogo" value="0x1" />
+        <flag name="disableHome" value="0x20"/>
+        <flag name="homeAsUp" value="0x4"/>
+        <flag name="none" value="0"/>
+        <flag name="showCustom" value="0x10"/>
+        <flag name="showHome" value="0x2"/>
+        <flag name="showTitle" value="0x8"/>
+        <flag name="useLogo" value="0x1"/>
     </attr>
     <attr name="divider" format="reference">
     </attr>
@@ -311,12 +305,12 @@
     <attr name="drawableTint" format="color">
     </attr>
     <attr name="drawableTintMode">
-        <enum name="add" value="16" />
-        <enum name="multiply" value="14" />
-        <enum name="screen" value="15" />
-        <enum name="src_atop" value="9" />
-        <enum name="src_in" value="5" />
-        <enum name="src_over" value="3" />
+        <enum name="add" value="16"/>
+        <enum name="multiply" value="14"/>
+        <enum name="screen" value="15"/>
+        <enum name="src_atop" value="9"/>
+        <enum name="src_in" value="5"/>
+        <enum name="src_over" value="3"/>
     </attr>
     <attr name="drawableTopCompat" format="reference">
     </attr>
@@ -337,8 +331,8 @@
     <attr name="embeddingDividerColor" format="reference|color">
     </attr>
     <attr name="embeddingDividerType">
-        <enum name="draggable" value="1" />
-        <enum name="fixed" value="0" />
+        <enum name="draggable" value="1"/>
+        <enum name="fixed" value="0"/>
     </attr>
     <attr name="embeddingDividerWidthDp" format="integer">
     </attr>
@@ -359,18 +353,18 @@
     <attr name="fastforward_icon" format="reference">
     </attr>
     <attr name="finishPrimaryWithPlaceholder">
-        <enum name="adjacent" value="2" />
-        <enum name="always" value="1" />
+        <enum name="adjacent" value="2"/>
+        <enum name="always" value="1"/>
     </attr>
     <attr name="finishPrimaryWithSecondary">
-        <enum name="adjacent" value="2" />
-        <enum name="always" value="1" />
-        <enum name="never" value="0" />
+        <enum name="adjacent" value="2"/>
+        <enum name="always" value="1"/>
+        <enum name="never" value="0"/>
     </attr>
     <attr name="finishSecondaryWithPrimary">
-        <enum name="adjacent" value="2" />
-        <enum name="always" value="1" />
-        <enum name="never" value="0" />
+        <enum name="adjacent" value="2"/>
+        <enum name="always" value="1"/>
+        <enum name="never" value="0"/>
     </attr>
     <attr name="firstBaselineToTopHeight" format="dimension">
     </attr>
@@ -385,11 +379,11 @@
     <attr name="fontProviderFallbackQuery" format="string">
     </attr>
     <attr name="fontProviderFetchStrategy">
-        <enum name="async" value="1" />
-        <enum name="blocking" value="0" />
+        <enum name="async" value="1"/>
+        <enum name="blocking" value="0"/>
     </attr>
     <attr name="fontProviderFetchTimeout" format="integer">
-        <enum name="forever" value="-1" />
+        <enum name="forever" value="-1"/>
     </attr>
     <attr name="fontProviderPackage" format="string">
     </attr>
@@ -398,8 +392,8 @@
     <attr name="fontProviderSystemFontFamily" format="string">
     </attr>
     <attr name="fontStyle">
-        <enum name="italic" value="1" />
-        <enum name="normal" value="0" />
+        <enum name="italic" value="1"/>
+        <enum name="normal" value="0"/>
     </attr>
     <attr name="fontVariationSettings" format="string">
     </attr>
@@ -430,20 +424,20 @@
     <attr name="iconTint" format="color">
     </attr>
     <attr name="iconTintMode">
-        <enum name="add" value="16" />
-        <enum name="multiply" value="14" />
-        <enum name="screen" value="15" />
-        <enum name="src_atop" value="9" />
-        <enum name="src_in" value="5" />
-        <enum name="src_over" value="3" />
+        <enum name="add" value="16"/>
+        <enum name="multiply" value="14"/>
+        <enum name="screen" value="15"/>
+        <enum name="src_atop" value="9"/>
+        <enum name="src_in" value="5"/>
+        <enum name="src_over" value="3"/>
     </attr>
     <attr name="iconifiedByDefault" format="boolean">
     </attr>
     <attr name="imageButtonStyle" format="reference">
     </attr>
     <attr name="image_display_mode">
-        <enum name="fill" value="1" />
-        <enum name="fit" value="0" />
+        <enum name="fill" value="1"/>
+        <enum name="fit" value="0"/>
     </attr>
     <attr name="indeterminateProgressStyle" format="reference">
     </attr>
@@ -508,9 +502,9 @@
     <attr name="lottie_applyShadowToLayers" format="boolean">
     </attr>
     <attr name="lottie_asyncUpdates">
-        <enum name="automatic" value="0" />
-        <enum name="disabled" value="2" />
-        <enum name="enabled" value="1" />
+        <enum name="automatic" value="0"/>
+        <enum name="disabled" value="2"/>
+        <enum name="enabled" value="1"/>
     </attr>
     <attr name="lottie_autoPlay" format="boolean">
     </attr>
@@ -541,15 +535,15 @@
     <attr name="lottie_rawRes" format="reference">
     </attr>
     <attr name="lottie_renderMode">
-        <enum name="automatic" value="0" />
-        <enum name="hardware" value="1" />
-        <enum name="software" value="2" />
+        <enum name="automatic" value="0"/>
+        <enum name="hardware" value="1"/>
+        <enum name="software" value="2"/>
     </attr>
     <attr name="lottie_repeatCount" format="integer">
     </attr>
     <attr name="lottie_repeatMode">
-        <enum name="restart" value="1" />
-        <enum name="reverse" value="2" />
+        <enum name="restart" value="1"/>
+        <enum name="reverse" value="2"/>
     </attr>
     <attr name="lottie_speed" format="float">
     </attr>
@@ -569,22 +563,18 @@
     </attr>
     <attr name="navigationIcon" format="reference">
     </attr>
-    <attr name="navigationMode">
-        <enum name="listMode" value="1" />
-        <enum name="normal" value="0" />
-        <enum name="tabMode" value="2" />
-    </attr>
+    
     <attr name="nestedScrollViewStyle" format="reference">
     </attr>
     <attr name="next_icon" format="reference">
     </attr>
     <attr name="numericModifiers">
-        <flag name="ALT" value="0x2" />
-        <flag name="CTRL" value="0x1000" />
-        <flag name="FUNCTION" value="0x8" />
-        <flag name="META" value="0x10000" />
-        <flag name="SHIFT" value="0x1" />
-        <flag name="SYM" value="0x4" />
+        <flag name="ALT" value="0x2"/>
+        <flag name="CTRL" value="0x1000"/>
+        <flag name="FUNCTION" value="0x8"/>
+        <flag name="META" value="0x10000"/>
+        <flag name="SHIFT" value="0x1"/>
+        <flag name="SYM" value="0x4"/>
     </attr>
     <attr name="overlapAnchor" format="boolean">
     </attr>
@@ -653,16 +643,16 @@
     <attr name="repeat_one_icon" format="reference">
     </attr>
     <attr name="repeat_toggle_modes">
-        <flag name="all" value="2" />
-        <flag name="none" value="0" />
-        <flag name="one" value="1" />
+        <flag name="all" value="2"/>
+        <flag name="none" value="0"/>
+        <flag name="one" value="1"/>
     </attr>
     <attr name="resize_mode">
-        <enum name="fill" value="3" />
-        <enum name="fit" value="0" />
-        <enum name="fixed_height" value="2" />
-        <enum name="fixed_width" value="1" />
-        <enum name="zoom" value="4" />
+        <enum name="fill" value="3"/>
+        <enum name="fit" value="0"/>
+        <enum name="fixed_height" value="2"/>
+        <enum name="fixed_width" value="1"/>
+        <enum name="zoom" value="4"/>
     </attr>
     <attr name="reverseLayout" format="boolean">
     </attr>
@@ -697,26 +687,26 @@
     <attr name="shortcutMatchRequired" format="boolean">
     </attr>
     <attr name="showAsAction">
-        <flag name="always" value="2" />
-        <flag name="collapseActionView" value="8" />
-        <flag name="ifRoom" value="1" />
-        <flag name="never" value="0" />
-        <flag name="withText" value="4" />
+        <flag name="always" value="2"/>
+        <flag name="collapseActionView" value="8"/>
+        <flag name="ifRoom" value="1"/>
+        <flag name="never" value="0"/>
+        <flag name="withText" value="4"/>
     </attr>
     <attr name="showDividers">
-        <flag name="beginning" value="1" />
-        <flag name="end" value="4" />
-        <flag name="middle" value="2" />
-        <flag name="none" value="0" />
+        <flag name="beginning" value="1"/>
+        <flag name="end" value="4"/>
+        <flag name="middle" value="2"/>
+        <flag name="none" value="0"/>
     </attr>
     <attr name="showText" format="boolean">
     </attr>
     <attr name="showTitle" format="boolean">
     </attr>
     <attr name="show_buffering">
-        <enum name="always" value="2" />
-        <enum name="never" value="0" />
-        <enum name="when_playing" value="1" />
+        <enum name="always" value="2"/>
+        <enum name="never" value="0"/>
+        <enum name="when_playing" value="1"/>
     </attr>
     <attr name="show_fastforward_button" format="boolean">
     </attr>
@@ -751,27 +741,27 @@
     <attr name="spinnerStyle" format="reference">
     </attr>
     <attr name="splitChangeAnimation">
-        <enum name="jumpCut" value="1" />
-        <enum name="systemDefault" value="0" />
+        <enum name="jumpCut" value="1"/>
+        <enum name="systemDefault" value="0"/>
     </attr>
     <attr name="splitCloseAnimation">
-        <enum name="jumpCut" value="1" />
-        <enum name="systemDefault" value="0" />
+        <enum name="jumpCut" value="1"/>
+        <enum name="systemDefault" value="0"/>
     </attr>
     <attr name="splitLayoutDirection">
-        <enum name="bottomToTop" value="4" />
-        <enum name="locale" value="0" />
-        <enum name="ltr" value="1" />
-        <enum name="rtl" value="2" />
-        <enum name="topToBottom" value="3" />
+        <enum name="bottomToTop" value="4"/>
+        <enum name="locale" value="0"/>
+        <enum name="ltr" value="1"/>
+        <enum name="rtl" value="2"/>
+        <enum name="topToBottom" value="3"/>
     </attr>
     <attr name="splitMaxAspectRatioInLandscape" format="float">
-        <enum name="alwaysAllow" value="0" />
-        <enum name="alwaysDisallow" value="-1" />
+        <enum name="alwaysAllow" value="0"/>
+        <enum name="alwaysDisallow" value="-1"/>
     </attr>
     <attr name="splitMaxAspectRatioInPortrait" format="float">
-        <enum name="alwaysAllow" value="0" />
-        <enum name="alwaysDisallow" value="-1" />
+        <enum name="alwaysAllow" value="0"/>
+        <enum name="alwaysDisallow" value="-1"/>
     </attr>
     <attr name="splitMinHeightDp" format="integer">
     </attr>
@@ -780,8 +770,8 @@
     <attr name="splitMinWidthDp" format="integer">
     </attr>
     <attr name="splitOpenAnimation">
-        <enum name="jumpCut" value="1" />
-        <enum name="systemDefault" value="0" />
+        <enum name="jumpCut" value="1"/>
+        <enum name="systemDefault" value="0"/>
     </attr>
     <attr name="splitRatio" format="float">
     </attr>
@@ -814,11 +804,11 @@
     <attr name="suggestionRowLayout" format="reference">
     </attr>
     <attr name="surface_type">
-        <enum name="none" value="0" />
-        <enum name="spherical_gl_surface_view" value="3" />
-        <enum name="surface_view" value="1" />
-        <enum name="texture_view" value="2" />
-        <enum name="video_decoder_gl_surface_view" value="4" />
+        <enum name="none" value="0"/>
+        <enum name="spherical_gl_surface_view" value="3"/>
+        <enum name="surface_view" value="1"/>
+        <enum name="texture_view" value="2"/>
+        <enum name="video_decoder_gl_surface_view" value="4"/>
     </attr>
     <attr name="switchMinWidth" format="dimension">
     </attr>
@@ -863,37 +853,23 @@
     <attr name="thumbTint" format="color">
     </attr>
     <attr name="thumbTintMode">
-        <enum name="add" value="16" />
-        <enum name="multiply" value="14" />
-        <enum name="screen" value="15" />
-        <enum name="src_atop" value="9" />
-        <enum name="src_in" value="5" />
-        <enum name="src_over" value="3" />
+        <enum name="add" value="16"/>
+        <enum name="multiply" value="14"/>
+        <enum name="screen" value="15"/>
+        <enum name="src_atop" value="9"/>
+        <enum name="src_in" value="5"/>
+        <enum name="src_over" value="3"/>
     </attr>
     <attr name="tickMark" format="reference">
     </attr>
     <attr name="tickMarkTint" format="color">
     </attr>
-    <attr name="tickMarkTintMode">
-        <enum name="add" value="16" />
-        <enum name="multiply" value="14" />
-        <enum name="screen" value="15" />
-        <enum name="src_atop" value="9" />
-        <enum name="src_in" value="5" />
-        <enum name="src_over" value="3" />
-    </attr>
+    
     <attr name="time_bar_min_update_interval" format="integer">
     </attr>
     <attr name="tint" format="color">
     </attr>
-    <attr name="tintMode">
-        <enum name="add" value="16" />
-        <enum name="multiply" value="14" />
-        <enum name="screen" value="15" />
-        <enum name="src_atop" value="9" />
-        <enum name="src_in" value="5" />
-        <enum name="src_over" value="3" />
-    </attr>
+    
     <attr name="title" format="string">
     </attr>
     <attr name="titleMargin" format="dimension">
@@ -931,12 +907,12 @@
     <attr name="trackTint" format="color">
     </attr>
     <attr name="trackTintMode">
-        <enum name="add" value="16" />
-        <enum name="multiply" value="14" />
-        <enum name="screen" value="15" />
-        <enum name="src_atop" value="9" />
-        <enum name="src_in" value="5" />
-        <enum name="src_over" value="3" />
+        <enum name="add" value="16"/>
+        <enum name="multiply" value="14"/>
+        <enum name="screen" value="15"/>
+        <enum name="src_atop" value="9"/>
+        <enum name="src_in" value="5"/>
+        <enum name="src_over" value="3"/>
     </attr>
     <attr name="ttcIndex" format="integer">
     </attr>

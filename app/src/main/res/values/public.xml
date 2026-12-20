@@ -35,7 +35,6 @@
     <public type="attr" name="actionBarDivider" id="0x7f040000" />
     <public type="attr" name="actionBarItemBackground" id="0x7f040001" />
     <public type="attr" name="actionBarPopupTheme" id="0x7f040002" />
-    <public type="attr" name="actionBarSize" id="0x7f040003" />
     <public type="attr" name="actionBarSplitStyle" id="0x7f040004" />
     <public type="attr" name="actionBarStyle" id="0x7f040005" />
     <public type="attr" name="actionBarTabBarStyle" id="0x7f040006" />
@@ -90,7 +89,6 @@
     <public type="attr" name="autoSizeMinTextSize" id="0x7f040037" />
     <public type="attr" name="autoSizePresetSizes" id="0x7f040038" />
     <public type="attr" name="autoSizeStepGranularity" id="0x7f040039" />
-    <public type="attr" name="autoSizeTextType" id="0x7f04003a" />
     <public type="attr" name="auto_show" id="0x7f04003b" />
     <public type="attr" name="background" id="0x7f04003c" />
     <public type="attr" name="backgroundSplit" id="0x7f04003d" />
@@ -277,7 +275,6 @@
     <public type="attr" name="multiChoiceItemLayout" id="0x7f0400f2" />
     <public type="attr" name="navigationContentDescription" id="0x7f0400f3" />
     <public type="attr" name="navigationIcon" id="0x7f0400f4" />
-    <public type="attr" name="navigationMode" id="0x7f0400f5" />
     <public type="attr" name="nestedScrollViewStyle" id="0x7f0400f6" />
     <public type="attr" name="next_icon" id="0x7f0400f7" />
     <public type="attr" name="numericModifiers" id="0x7f0400f8" />
@@ -402,10 +399,8 @@
     <public type="attr" name="thumbTintMode" id="0x7f04016f" />
     <public type="attr" name="tickMark" id="0x7f040170" />
     <public type="attr" name="tickMarkTint" id="0x7f040171" />
-    <public type="attr" name="tickMarkTintMode" id="0x7f040172" />
     <public type="attr" name="time_bar_min_update_interval" id="0x7f040173" />
     <public type="attr" name="tint" id="0x7f040174" />
-    <public type="attr" name="tintMode" id="0x7f040175" />
     <public type="attr" name="title" id="0x7f040176" />
     <public type="attr" name="titleMargin" id="0x7f040177" />
     <public type="attr" name="titleMarginBottom" id="0x7f040178" />
